@@ -1,0 +1,23 @@
+# TODO for Check Point Gaming Center Website
+
+- [x] Create index.html with landing and main page structure
+- [x] Create styles.css with dark theme, neon colors, animations, responsive design
+- [x] Create script.js for smooth page transition on button click
+- [x] Add vibe6.png to vibe images
+- [x] Wrap all images in separate cards with flying hover effect
+- [x] Adjust layout to fit content at 100% zoom with scrolling
+- [x] Change landing page to small circular logo above text with new text style
+- [x] Apply gradient text style to all headings and cyan italic to description
+- [x] Remove image cards, back to direct img with hover scale
+- [x] Change image grids to 3 columns per row
+- [x] Add 3D rectangle container for contact section
+- [x] Make contact links separate balloon-like rectangles
+- [x] Add text in vibe section
+- [x] Add navigation bar with section links and smooth scrolling
+- [x] Add text in game boards section
+- [x] Make about section in box form and arrange rest consistently
+- [x] Make container full width to reduce black sides
+- [x] Add margin to container for some space on sides
+- [x] Revert container to original centered layout
+- [x] Remove scroll bar from landing page
+- [x] Test the website by opening in browser
