@@ -20,4 +20,5 @@
 - [x] Add margin to container for some space on sides
 - [x] Revert container to original centered layout
 - [x] Remove scroll bar from landing page
+- [x] Make website fully responsive for all screen sizes
 - [x] Test the website by opening in browser
