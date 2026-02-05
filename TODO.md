@@ -21,4 +21,8 @@
 - [x] Revert container to original centered layout
 - [x] Remove scroll bar from landing page
 - [x] Make website fully responsive for all screen sizes
+- [x] Keep image grids always 3 columns per row on all screens
+- [x] Keep navbar horizontal on small screens
+- [x] Make navbar links fit in one line on small screens
+- [x] Adjust navbar for iPhone 11 screen
 - [x] Test the website by opening in browser
